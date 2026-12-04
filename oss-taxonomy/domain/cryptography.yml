@@ -9,3 +9,5 @@ related:
   - encryption
   - key-establishment
   - signature-verification
+aliases:
+  - crypto

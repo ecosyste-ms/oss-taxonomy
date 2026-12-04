@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-04T13:56:12Z",
+  "generated_at": "2026-12-04T15:38:02Z",
   "audience": [
     {
       "name": "content-creator",
@@ -538,6 +538,9 @@
         "encryption",
         "key-establishment",
         "signature-verification"
+      ],
+      "aliases": [
+        "crypto"
       ]
     },
     {
