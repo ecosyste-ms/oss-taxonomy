@@ -1,0 +1,13 @@
+name: cryptographic-hashing
+description: Computing message digests with cryptographic hash functions for uses such as checking file integrity.
+examples:
+  - blake3
+  - sha2
+related:
+  - cryptography
+  - signature-generation
+  - signature-verification
+tags:
+  - message-digest
+  - hashing
+  - sha-2

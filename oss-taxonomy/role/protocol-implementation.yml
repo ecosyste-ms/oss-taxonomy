@@ -1,0 +1,10 @@
+name: protocol-implementation
+description: Software that implements the rules for exchanging messages with a peer, including processing protocol messages and responding to them as the protocol requires.
+examples:
+  - rustls
+  - openssh
+related:
+  - networking
+  - protocol-conformance
+  - tls
+  - ssh

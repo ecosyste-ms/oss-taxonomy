@@ -1,0 +1,11 @@
+name: cryptography
+description: Software for building or applying cryptographic primitives and protocols to protect data and communications.
+examples:
+  - libsodium
+  - liboqs
+  - gnupg
+related:
+  - security
+  - encryption
+  - key-establishment
+  - signature-verification

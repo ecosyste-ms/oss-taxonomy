@@ -1,0 +1,17 @@
+name: key-derivation
+description: Deriving key material from an input secret or password using a key derivation function. The operation can incorporate a salt and application context.
+examples:
+  - crypto/hkdf
+  - hkdf
+related:
+  - cryptography
+  - key-establishment
+  - key-management
+aliases:
+  - key-derivation-function
+ecosystems:
+  - go
+  - cargo
+tags:
+  - hkdf
+  - password-based-key-derivation

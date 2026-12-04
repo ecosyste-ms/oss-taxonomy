@@ -1,18 +1,16 @@
 name: ffi
-description: Foreign function interfaces and native binding generators that let code in one language call into another or into C libraries.
+description: Providing reusable machinery for calling functions across language boundaries, such as a runtime call interface or a generator that produces bindings for different libraries.
 examples:
   - pyo3
   - cffi
   - napi-rs
   - jna
-  - node-gyp
 related:
+  - language-binding
   - code-generation
   - runtime-management
 aliases:
   - foreign-function-interface
-  - native-bindings
-  - language-bindings
 ecosystems:
   - pypi
   - cargo
@@ -20,6 +18,7 @@ ecosystems:
   - maven
   - rubygems
 tags:
+  - native-bindings
   - ffi
   - bindings
   - native

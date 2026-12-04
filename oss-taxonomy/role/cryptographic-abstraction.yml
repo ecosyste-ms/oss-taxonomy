@@ -1,0 +1,11 @@
+name: cryptographic-abstraction
+description: An application-facing API that manages cryptographic choices or state for the caller, such as generating nonces, combining encryption with authentication, or rotating keys. Look for the cryptographic operation the caller can leave to the API beyond handling buffers, types or errors.
+examples:
+  - cryptography
+  - spring-security-crypto
+related:
+  - cryptography
+  - library
+  - cryptographic-implementation
+aliases:
+  - high-level-cryptographic-api

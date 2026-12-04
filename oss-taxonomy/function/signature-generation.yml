@@ -1,0 +1,15 @@
+name: signature-generation
+description: Creating a digital signature over data with a private key so that others can verify it with the corresponding public key.
+examples:
+  - minisign
+  - liboqs
+related:
+  - cryptography
+  - signature-verification
+  - software-signing
+aliases:
+  - digital-signature-generation
+tags:
+  - digital-signature
+  - ed25519
+  - ml-dsa

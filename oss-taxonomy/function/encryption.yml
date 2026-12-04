@@ -1,23 +1,20 @@
 name: encryption
-description: Cryptographic libraries, key management, and data encryption tools.
+description: Encrypting plaintext with a key to protect its confidentiality, or decrypting ciphertext to recover the plaintext.
 examples:
   - openssl
   - libsodium
   - age
 related:
+  - cryptography
+  - key-management
   - security
   - authentication
-aliases:
-  - cryptography
-  - crypto
-  - key-management
 ecosystems:
   - pypi
   - cargo
   - npm
   - go
 tags:
-  - encryption
-  - keys
-  - certificates
-  - hashing
+  - ciphertext
+  - decryption
+  - confidentiality

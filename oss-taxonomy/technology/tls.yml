@@ -2,8 +2,11 @@ name: tls
 description: Transport Layer Security for encrypted communication, peer authentication, and integrity protection.
 examples:
   - openssl
+  - rustls
   - curl
 related:
+  - protocol-implementation
+  - key-establishment
   - encryption
   - authentication
   - security

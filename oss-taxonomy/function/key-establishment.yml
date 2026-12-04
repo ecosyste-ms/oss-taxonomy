@@ -1,0 +1,16 @@
+name: key-establishment
+description: Establishing shared secret key material between parties through mechanisms such as key agreement, key transport or key encapsulation.
+examples:
+  - liboqs
+  - crypto/ecdh
+related:
+  - cryptography
+  - encryption
+  - tls
+  - ssh
+tags:
+  - diffie-hellman
+  - key-agreement
+  - key-encapsulation
+  - kem
+  - ml-kem

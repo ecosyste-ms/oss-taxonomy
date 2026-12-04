@@ -16,6 +16,7 @@ domain:bioinformatics
 domain:blockchain
 domain:cloud-computing
 domain:content-management
+domain:cryptography
 domain:data-science
 domain:database
 domain:desktop-development
@@ -47,6 +48,7 @@ function:binary-data
 function:browser-automation
 function:bundling
 function:caching
+function:certificate-management
 function:ci-cd
 function:cli-building
 function:code-editing
@@ -59,6 +61,7 @@ function:configuration
 function:connection-pooling
 function:containerization
 function:coverage
+function:cryptographic-hashing
 function:data-analysis
 function:data-mapping
 function:data-provenance
@@ -90,12 +93,16 @@ function:identifier-generation
 function:image-processing
 function:interactive-computing
 function:internationalization
+function:key-derivation
+function:key-establishment
+function:key-management
 function:language-server
 function:literate-programming
 function:llm-orchestration
 function:logging
 function:map-rendering
 function:memory-management
+function:message-authentication
 function:messaging
 function:minification
 function:mocking
@@ -131,8 +138,11 @@ function:secrets-management
 function:security-scanning
 function:serialization
 function:service-api-client
+function:signature-generation
+function:signature-verification
 function:simulation
 function:site-generation
+function:software-signing
 function:source-maps
 function:static-analysis
 function:statistical-modeling
@@ -170,6 +180,9 @@ role:application
 role:build-tool
 role:cli-tool
 role:compiler
+role:cryptographic-abstraction
+role:cryptographic-implementation
+role:cryptographic-provider
 role:database-system
 role:debugger
 role:editor
@@ -177,6 +190,7 @@ role:emulator
 role:formatter
 role:framework
 role:language
+role:language-binding
 role:library
 role:linter
 role:native-extension
@@ -184,6 +198,7 @@ role:operating-system
 role:orchestrator
 role:package-manager
 role:plugin
+role:protocol-implementation
 role:reference-data
 role:registry
 role:runtime
@@ -296,6 +311,7 @@ technology:vue
 technology:wasm
 technology:webpack
 technology:websocket
+technology:x509
 technology:xml
 technology:yaml
 technology:zlib-format

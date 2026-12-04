@@ -1,0 +1,14 @@
+name: signature-verification
+description: Checking a digital signature against the signed data and a public key.
+examples:
+  - gpgv
+  - minisign
+  - cosign
+related:
+  - cryptography
+  - signature-generation
+  - software-signing
+aliases:
+  - digital-signature-verification
+tags:
+  - digital-signature

@@ -1,0 +1,15 @@
+name: x509
+description: The X.509 standard for public-key certificates that bind a public key to a subject through an issuer's signature.
+examples:
+  - rustls-webpki
+  - step-ca
+  - openssl
+related:
+  - certificate-management
+  - signature-verification
+  - tls
+aliases:
+  - x.509
+tags:
+  - public-key-infrastructure
+  - certificate-path-validation
