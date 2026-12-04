@@ -1,0 +1,11 @@
+name: certificate-management
+description: Managing the lifecycle of public-key certificates, including requesting, issuing, renewing or revoking them.
+examples:
+  - cert-manager
+  - step-ca
+related:
+  - key-management
+  - x509
+  - authentication
+aliases:
+  - certificate-lifecycle-management

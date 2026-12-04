@@ -1,0 +1,13 @@
+name: language-binding
+description: A wrapper that lets programs call a specific library written in another programming language.
+examples:
+  - pynacl
+  - liboqs-python
+  - RSQLite
+related:
+  - ffi
+  - library
+  - native-extension
+aliases:
+  - language-bindings
+  - language-wrapper

@@ -1,0 +1,14 @@
+name: software-signing
+description: Signing software artifacts such as packages, executables or container images so recipients can verify their origin and integrity.
+examples:
+  - apksigner
+  - cosign
+related:
+  - signature-generation
+  - signature-verification
+  - release-management
+aliases:
+  - code-signing
+tags:
+  - artifact-signing
+  - package-signing

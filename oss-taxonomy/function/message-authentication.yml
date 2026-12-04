@@ -1,0 +1,17 @@
+name: message-authentication
+description: Computing or checking a message authentication code with a shared secret key to verify message integrity and authenticity.
+examples:
+  - crypto/hmac
+  - retail-mac
+related:
+  - cryptography
+  - cryptographic-hashing
+  - signature-verification
+aliases:
+  - message-authentication-code
+ecosystems:
+  - go
+  - cargo
+tags:
+  - hmac
+  - cmac

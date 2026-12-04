@@ -1,0 +1,10 @@
+name: cryptographic-implementation
+description: Code that performs the steps of a named cryptographic algorithm. Apply the role to the component and algorithm together. A component can implement an algorithm using arithmetic or lower-level primitives supplied by another library. If a distribution includes another project's implementation, retain its source identity when counting implementations.
+examples:
+  - libsodium
+  - sha2
+  - liboqs
+related:
+  - cryptography
+  - cryptographic-provider
+  - library

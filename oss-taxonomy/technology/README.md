@@ -84,6 +84,7 @@ This facet describes **specific technologies, languages, or frameworks** used or
 - `vite`: A fast build tool and development server for modern web projects with native ES modules support
 - `vue`: A progressive JavaScript framework for building user interfaces with a gentle learning curve
 - `webpack`: A module bundler for JavaScript applications that packages code and assets for deployment
+- `x509`: The X.509 standard for public-key certificates that bind a public key to a subject through an issuer's signature.
 - `xml`: Extensible Markup Language, a markup format for structured documents and data with named elements and attributes.
 - `yaml`: YAML, a structured text serialization format commonly used for configuration and data exchange.
 

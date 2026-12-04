@@ -7,6 +7,7 @@ This facet describes the **field or industry** the software is designed for.
 - `blockchain`: Blockchain development, cryptocurrency, smart contracts, and web3 applications
 - `cloud-computing`: Cloud-native applications, serverless frameworks, and cloud infrastructure tools
 - `content-management`: Content management systems, wikis, blogs, and platforms for creating and managing digital content
+- `cryptography`: Software for building or applying cryptographic primitives and protocols to protect data and communications.
 - `data-science`: Analyzing and modeling data
 - `database`: Database management systems, ORMs, query builders, and data storage solutions
 - `desktop-development`: Frameworks and tools for building native and cross-platform desktop applications

@@ -1,0 +1,11 @@
+name: key-management
+description: Managing cryptographic keys over their lifetime, including storage, access control, rotation and destruction.
+examples:
+  - openbao
+  - softhsm2
+related:
+  - cryptography
+  - secrets-management
+  - encryption
+aliases:
+  - cryptographic-key-management

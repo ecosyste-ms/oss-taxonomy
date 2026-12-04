@@ -1,0 +1,9 @@
+name: cryptographic-provider
+description: A component that implements a host's cryptographic provider interface. The host can load providers that implement algorithms, delegate operations to a library or device, or expose no algorithms.
+examples:
+  - oqs-provider
+  - bcprov-jdk18on
+related:
+  - cryptographic-implementation
+  - plugin
+  - cryptography

@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-11-20T11:55:59Z",
+  "generated_at": "2026-12-04T15:38:02Z",
   "audience": [
     {
       "name": "content-creator",
@@ -523,6 +523,24 @@
         "content",
         "publishing",
         "blogging"
+      ]
+    },
+    {
+      "name": "cryptography",
+      "description": "Software for building or applying cryptographic primitives and protocols to protect data and communications.",
+      "examples": [
+        "libsodium",
+        "liboqs",
+        "gnupg"
+      ],
+      "related": [
+        "security",
+        "encryption",
+        "key-establishment",
+        "signature-verification"
+      ],
+      "aliases": [
+        "crypto"
       ]
     },
     {
@@ -1454,6 +1472,22 @@
       ]
     },
     {
+      "name": "certificate-management",
+      "description": "Managing the lifecycle of public-key certificates, including requesting, issuing, renewing or revoking them.",
+      "examples": [
+        "cert-manager",
+        "step-ca"
+      ],
+      "related": [
+        "key-management",
+        "x509",
+        "authentication"
+      ],
+      "aliases": [
+        "certificate-lifecycle-management"
+      ]
+    },
+    {
       "name": "ci-cd",
       "description": "Software for automating continuous integration and continuous deployment workflows.",
       "examples": [
@@ -1806,6 +1840,24 @@
         "metrics",
         "testing",
         "reporting"
+      ]
+    },
+    {
+      "name": "cryptographic-hashing",
+      "description": "Computing message digests with cryptographic hash functions for uses such as checking file integrity.",
+      "examples": [
+        "blake3",
+        "sha2"
+      ],
+      "related": [
+        "cryptography",
+        "signature-generation",
+        "signature-verification"
+      ],
+      "tags": [
+        "message-digest",
+        "hashing",
+        "sha-2"
       ]
     },
     {
@@ -2262,20 +2314,17 @@
     },
     {
       "name": "encryption",
-      "description": "Cryptographic libraries, key management, and data encryption tools.",
+      "description": "Encrypting plaintext with a key to protect its confidentiality, or decrypting ciphertext to recover the plaintext.",
       "examples": [
         "openssl",
         "libsodium",
         "age"
       ],
       "related": [
+        "cryptography",
+        "key-management",
         "security",
         "authentication"
-      ],
-      "aliases": [
-        "cryptography",
-        "crypto",
-        "key-management"
       ],
       "ecosystems": [
         "pypi",
@@ -2284,10 +2333,9 @@
         "go"
       ],
       "tags": [
-        "encryption",
-        "keys",
-        "certificates",
-        "hashing"
+        "ciphertext",
+        "decryption",
+        "confidentiality"
       ]
     },
     {
@@ -2403,22 +2451,20 @@
     },
     {
       "name": "ffi",
-      "description": "Foreign function interfaces and native binding generators that let code in one language call into another or into C libraries.",
+      "description": "Providing reusable machinery for calling functions across language boundaries, such as a runtime call interface or a generator that produces bindings for different libraries.",
       "examples": [
         "pyo3",
         "cffi",
         "napi-rs",
-        "jna",
-        "node-gyp"
+        "jna"
       ],
       "related": [
+        "language-binding",
         "code-generation",
         "runtime-management"
       ],
       "aliases": [
-        "foreign-function-interface",
-        "native-bindings",
-        "language-bindings"
+        "foreign-function-interface"
       ],
       "ecosystems": [
         "pypi",
@@ -2428,6 +2474,7 @@
         "rubygems"
       ],
       "tags": [
+        "native-bindings",
         "ffi",
         "bindings",
         "native",
@@ -2782,6 +2829,67 @@
       ]
     },
     {
+      "name": "key-derivation",
+      "description": "Deriving key material from an input secret or password using a key derivation function. The operation can incorporate a salt and application context.",
+      "examples": [
+        "crypto/hkdf",
+        "hkdf"
+      ],
+      "related": [
+        "cryptography",
+        "key-establishment",
+        "key-management"
+      ],
+      "aliases": [
+        "key-derivation-function"
+      ],
+      "ecosystems": [
+        "go",
+        "cargo"
+      ],
+      "tags": [
+        "hkdf",
+        "password-based-key-derivation"
+      ]
+    },
+    {
+      "name": "key-establishment",
+      "description": "Establishing shared secret key material between parties through mechanisms such as key agreement, key transport or key encapsulation.",
+      "examples": [
+        "liboqs",
+        "crypto/ecdh"
+      ],
+      "related": [
+        "cryptography",
+        "encryption",
+        "tls",
+        "ssh"
+      ],
+      "tags": [
+        "diffie-hellman",
+        "key-agreement",
+        "key-encapsulation",
+        "kem",
+        "ml-kem"
+      ]
+    },
+    {
+      "name": "key-management",
+      "description": "Managing cryptographic keys over their lifetime, including storage, access control, rotation and destruction.",
+      "examples": [
+        "openbao",
+        "softhsm2"
+      ],
+      "related": [
+        "cryptography",
+        "secrets-management",
+        "encryption"
+      ],
+      "aliases": [
+        "cryptographic-key-management"
+      ]
+    },
+    {
       "name": "language-server",
       "description": "Language Server Protocol implementations that provide editors with completion, diagnostics, and navigation for a language.",
       "examples": [
@@ -2936,6 +3044,30 @@
         "arenas",
         "mmap",
         "memory"
+      ]
+    },
+    {
+      "name": "message-authentication",
+      "description": "Computing or checking a message authentication code with a shared secret key to verify message integrity and authenticity.",
+      "examples": [
+        "crypto/hmac",
+        "retail-mac"
+      ],
+      "related": [
+        "cryptography",
+        "cryptographic-hashing",
+        "signature-verification"
+      ],
+      "aliases": [
+        "message-authentication-code"
+      ],
+      "ecosystems": [
+        "go",
+        "cargo"
+      ],
+      "tags": [
+        "hmac",
+        "cmac"
       ]
     },
     {
@@ -3930,6 +4062,47 @@
       ]
     },
     {
+      "name": "signature-generation",
+      "description": "Creating a digital signature over data with a private key so that others can verify it with the corresponding public key.",
+      "examples": [
+        "minisign",
+        "liboqs"
+      ],
+      "related": [
+        "cryptography",
+        "signature-verification",
+        "software-signing"
+      ],
+      "aliases": [
+        "digital-signature-generation"
+      ],
+      "tags": [
+        "digital-signature",
+        "ed25519",
+        "ml-dsa"
+      ]
+    },
+    {
+      "name": "signature-verification",
+      "description": "Checking a digital signature against the signed data and a public key.",
+      "examples": [
+        "gpgv",
+        "minisign",
+        "cosign"
+      ],
+      "related": [
+        "cryptography",
+        "signature-generation",
+        "software-signing"
+      ],
+      "aliases": [
+        "digital-signature-verification"
+      ],
+      "tags": [
+        "digital-signature"
+      ]
+    },
+    {
       "name": "simulation",
       "description": "Software for modeling systems, processes, and phenomena over time for analysis and prediction.",
       "examples": [
@@ -3989,6 +4162,26 @@
         "content",
         "jamstack",
         "prerendering"
+      ]
+    },
+    {
+      "name": "software-signing",
+      "description": "Signing software artifacts such as packages, executables or container images so recipients can verify their origin and integrity.",
+      "examples": [
+        "apksigner",
+        "cosign"
+      ],
+      "related": [
+        "signature-generation",
+        "signature-verification",
+        "release-management"
+      ],
+      "aliases": [
+        "code-signing"
+      ],
+      "tags": [
+        "artifact-signing",
+        "package-signing"
       ]
     },
     {
@@ -5039,6 +5232,49 @@
       ]
     },
     {
+      "name": "cryptographic-abstraction",
+      "description": "An application-facing API that manages cryptographic choices or state for the caller, such as generating nonces, combining encryption with authentication, or rotating keys. Look for the cryptographic operation the caller can leave to the API beyond handling buffers, types or errors.",
+      "examples": [
+        "cryptography",
+        "spring-security-crypto"
+      ],
+      "related": [
+        "cryptography",
+        "library",
+        "cryptographic-implementation"
+      ],
+      "aliases": [
+        "high-level-cryptographic-api"
+      ]
+    },
+    {
+      "name": "cryptographic-implementation",
+      "description": "Code that performs the steps of a named cryptographic algorithm. Apply the role to the component and algorithm together. A component can implement an algorithm using arithmetic or lower-level primitives supplied by another library. If a distribution includes another project's implementation, retain its source identity when counting implementations.",
+      "examples": [
+        "libsodium",
+        "sha2",
+        "liboqs"
+      ],
+      "related": [
+        "cryptography",
+        "cryptographic-provider",
+        "library"
+      ]
+    },
+    {
+      "name": "cryptographic-provider",
+      "description": "A component that implements a host's cryptographic provider interface. The host can load providers that implement algorithms, delegate operations to a library or device, or expose no algorithms.",
+      "examples": [
+        "oqs-provider",
+        "bcprov-jdk18on"
+      ],
+      "related": [
+        "cryptographic-implementation",
+        "plugin",
+        "cryptography"
+      ]
+    },
+    {
       "name": "database-system",
       "description": "Complete database management systems for storing, querying, and managing data.",
       "examples": [
@@ -5200,6 +5436,24 @@
         "mvc",
         "architecture",
         "backend"
+      ]
+    },
+    {
+      "name": "language-binding",
+      "description": "A wrapper that lets programs call a specific library written in another programming language.",
+      "examples": [
+        "pynacl",
+        "liboqs-python",
+        "RSQLite"
+      ],
+      "related": [
+        "ffi",
+        "library",
+        "native-extension"
+      ],
+      "aliases": [
+        "language-bindings",
+        "language-wrapper"
       ]
     },
     {
@@ -5433,6 +5687,20 @@
         "extension",
         "addon",
         "integration"
+      ]
+    },
+    {
+      "name": "protocol-implementation",
+      "description": "Software that implements the rules for exchanging messages with a peer, including processing protocol messages and responding to them as the protocol requires.",
+      "examples": [
+        "rustls",
+        "openssh"
+      ],
+      "related": [
+        "networking",
+        "protocol-conformance",
+        "tls",
+        "ssh"
       ]
     },
     {
@@ -8106,9 +8374,12 @@
       "description": "Transport Layer Security for encrypted communication, peer authentication, and integrity protection.",
       "examples": [
         "openssl",
+        "rustls",
         "curl"
       ],
       "related": [
+        "protocol-implementation",
+        "key-establishment",
         "encryption",
         "authentication",
         "security"
@@ -8319,6 +8590,27 @@
         "protocol",
         "framing",
         "bidirectional"
+      ]
+    },
+    {
+      "name": "x509",
+      "description": "The X.509 standard for public-key certificates that bind a public key to a subject through an issuer's signature.",
+      "examples": [
+        "rustls-webpki",
+        "step-ca",
+        "openssl"
+      ],
+      "related": [
+        "certificate-management",
+        "signature-verification",
+        "tls"
+      ],
+      "aliases": [
+        "x.509"
+      ],
+      "tags": [
+        "public-key-infrastructure",
+        "certificate-path-validation"
       ]
     },
     {
