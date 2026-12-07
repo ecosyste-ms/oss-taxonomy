@@ -215,6 +215,48 @@ module ExternalSources
     end
   end
 
+  class WikidataSoftwareCategories
+    ENDPOINT = 'https://query.wikidata.org/sparql'
+    QUERY = <<~SPARQL.freeze
+      SELECT ?category ?categoryLabel (COUNT(DISTINCT ?software) AS ?count)
+      WHERE {
+        ?software wdt:P31 wd:Q7397;
+                  wdt:P136 ?category.
+        SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+      }
+      GROUP BY ?category ?categoryLabel
+      ORDER BY DESC(?count)
+      LIMIT %<limit>d
+    SPARQL
+
+    def initialize(client: HTTPClient.new, limit: 200)
+      @client = client
+      @limit = limit || 200
+    end
+
+    def collect(input: nil)
+      return parse(Input.read(input, @client)) if input
+
+      query = format(QUERY, limit: @limit)
+      url = "#{ENDPOINT}?#{URI.encode_www_form(format: 'json', query: query)}"
+      parse(@client.get(url))
+    end
+
+    def parse(body)
+      JSON.parse(body).dig('results', 'bindings').map do |binding|
+        entity_url = binding.dig('category', 'value').sub('http://', 'https://')
+        {
+          'source' => 'wikidata',
+          'kind' => 'software-category',
+          'id' => entity_url.split('/').last,
+          'label' => binding.dig('categoryLabel', 'value'),
+          'count' => binding.dig('count', 'value').to_i,
+          'url' => entity_url
+        }
+      end.first(@limit)
+    end
+  end
+
   class StackOverflowTags
     ENDPOINT = 'https://api.stackexchange.com/2.3/tags'
 
@@ -358,6 +400,7 @@ module ExternalSources
     'pypi-classifiers' => PyPIClassifiers,
     'stackoverflow-tags' => StackOverflowTags,
     'stackshare-categories' => StackShareCategories,
+    'wikidata-software-categories' => WikidataSoftwareCategories,
     'wikidata-software-classes' => WikidataSoftwareClasses
   }.freeze
   MULTI_KIND_SOURCES = %w[
