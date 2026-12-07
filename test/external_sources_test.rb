@@ -70,6 +70,40 @@ class ExternalSourcesTest < Test::Unit::TestCase
     assert_equal 57, record['count']
   end
 
+  def test_wikidata_software_categories_extract_entity_ids
+    body = JSON.generate('results' => { 'bindings' => [{
+      'category' => { 'value' => 'http://www.wikidata.org/entity/Q7889' },
+      'categoryLabel' => { 'value' => 'action game' },
+      'count' => { 'value' => '45272' }
+    }] })
+
+    record = ExternalSources::WikidataSoftwareCategories.new.parse(body).first
+
+    assert_equal 'software-category', record['kind']
+    assert_equal 'Q7889', record['id']
+    assert_equal 45_272, record['count']
+    assert_equal 'https://www.wikidata.org/entity/Q7889', record['url']
+  end
+
+  def test_wikidata_software_categories_query_counts_distinct_software_instances
+    client = Object.new
+    def client.get(url)
+      @url = url
+      JSON.generate('results' => { 'bindings' => [] })
+    end
+    def client.url
+      @url
+    end
+
+    ExternalSources::WikidataSoftwareCategories.new(client: client, limit: 7).collect
+    query = URI.decode_www_form(URI(client.url).query).to_h.fetch('query')
+
+    assert_includes query, 'wdt:P31 wd:Q7397'
+    assert_includes query, 'wdt:P136 ?category'
+    assert_includes query, 'COUNT(DISTINCT ?software)'
+    assert_includes query, 'LIMIT 7'
+  end
+
   def test_stackoverflow_tags_include_question_counts
     body = JSON.generate('items' => [{ 'name' => 'matlab', 'count' => 94_518 }])
 
